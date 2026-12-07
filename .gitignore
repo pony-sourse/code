@@ -1,0 +1,17 @@
+/config.local.R
+/data/
+/results/
+/.run_lock/
+**/__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+*.RDS
+*.bin
+*.xlsx
+*.xpt
+*.sav
+*.dta
+*.log
